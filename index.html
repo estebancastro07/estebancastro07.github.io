@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>para Angela</title>
+  <style>
+    :root{
+      --paper:#fffef6;
+      --accent:#ffde59;
+      --text:#333;
+      --shadow: rgba(0,0,0,0.08);
+    }
+    html,body{height:100%;margin:0;font-family: 'Georgia', serif;background:var(--accent);}
+    .decor{position:fixed;pointer-events:none;z-index:0}
+    .decor img{width:80px;opacity:0.95}
+    .decor.top-left{top:20px;left:20px}
+    .decor.top-right{top:20px;right:20px}
+    .decor.bottom-left{bottom:20px;left:20px}
+    .decor.bottom-right{bottom:20px;right:20px}
+    .card-wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:40px;box-sizing:border-box}
+    .card{position:relative;background:var(--paper);width:100%;max-width:800px;padding:38px;border-radius:12px;box-shadow:0 10px 30px var(--shadow);z-index:1}
+    .card h1{margin:0 0 10px 0;font-size:28px;color:var(--text);letter-spacing:0.5px}
+    .card p{line-height:1.6;color:var(--text);margin:12px 0;font-size:18px}
+    .signature{margin-top:24px;text-align:right;font-style:italic;font-weight:600}
+    .inline-snoopy{width:48px;vertical-align:middle;margin:0 10px}
+    .heart{display:inline-block;margin-left:8px;color:#e74c3c;font-size:20px}
+    .controls{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+    .btn{background:#fff;border:1px solid #eee;padding:8px 12px;border-radius:8px;cursor:pointer;transition:0.3s}
+    .btn:hover{background:#f5f5f5}
+    .note{font-size:13px;color:#666;margin-top:8px}
+    @media (max-width:520px){
+      .card{padding:20px}
+      .decor img{width:60px}
+    }
+  </style>
+</head>
+<body>
+  <div class="decor top-left"><img src="snoopy1.jpg.png" alt="Snoopy" /></div>
+  <div class="decor top-right"><img src="snoopy2.jpg.png" alt="Snoopy" /></div>
+  <div class="decor bottom-left"><img src="snoopy3.jpg.png" alt="Snoopy" /></div>
+  <div class="decor bottom-right"><img src="snoopy4.jpg.png" alt="Snoopy" /></div>
+
+  <div class="card-wrap">
+    <article class="card">
+      <div class="controls">
+        <button class="btn" onclick="playMusic()">🎵 Oprime aqui</button>
+        </div>  
+        <audio id="musica" loop>
+        <source src="tengoganas.mp3" type="audio/mpeg">
+        Tu navegador no soporta el audio.
+        </audio>
+    <script>
+  function playMusic(tengoganas){
+    document.getElementById('musica').play();
+  }
+</script>
+
+      <h1>Para mi angelito</h1>
+
+      <p>Mi reina, <img class="inline-snoopy" src="snoopy5.jpg.png" alt="Snoopy" /></p>
+
+      <p>Aprovecho esta oportunidad para expresarte cuanto te amo, no sabes lo feliz que me hace haber coincidido contigo, quiero que sepas que estare siempre para ti, en las buenas y en las malas.
+        Cuenta conmigo para cualquier cosa, no tengas pena de pedirme algo, sabes que yo lo daria todo por ti. Ya te lo habia dicho pero quiero que lo tengas muy presente, quiero tener mi vida junto a ti y progresar juntos, creo firmemente en ti, puedes lograr cualquier cosa que te propongas.</p>
+
+      <p>Te quiero con todo mi corazon, nunca lo olvides <span class="heart">♥</span></p>
+
+      <div class="signature">Con todo mi amor,<br>— Juan
+    
+</body>
+</html>
